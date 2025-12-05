@@ -1,0 +1,269 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.container {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-height: 40vh;
+}
+
+/* Header Styles Starts */
+
+.bogo-title-wrapper {
+    width: 343px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.bogo-title {
+    font-family: 'inter';
+    color: #FF6B82;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: 0;
+
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background-color: #C8C8C8;
+    width: 91.65px;
+}
+/* Header Styles end */
+
+
+/* body styles starts */
+
+.offers-wrapper {
+    width: 341px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0 auto;
+}
+
+
+
+.offer-box {
+    background: #fff;
+    border: 1px solid black;
+    padding: 18px;
+    position: relative;
+    font-family: Arial, sans-serif;
+}
+
+.offer-box.active {
+    background: #ffeef3;
+    border: 2px solid #ffadc2;
+    
+}
+
+.popular-tag {
+    position: absolute;
+    top: -12px;
+    right: 3px;
+    background: #ff5c85;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 4px 4px 0 0;
+    font-weight: 700;
+}
+
+
+
+.offer-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.top-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.subtext {
+    font-size: 12px;
+    color: #6d6d6d;
+    font-family: 'Inter', sans-serif;
+}
+
+
+.unit-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.discount-badge {
+    
+    background: #ff5c85;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px 2px 6px;
+    border-radius: 1px;
+    font-weight: 400;
+    text-align: center ;
+}
+
+.price {
+    margin-left: auto;
+    text-align: right;
+}
+
+.price .main {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14.46px;
+    line-height: 1;
+    letter-spacing: 0;
+    width: 82px;
+    height: 18px;
+
+}
+
+.price .old {
+    text-decoration: line-through;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    line-height: 1;
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 0;
+    opacity: 0.3;
+    float: left;
+    padding-left: 3px;
+
+}
+
+.dropdown-container {
+    margin-top: 15px;
+    width: 60%;
+    margin-left: 2rem;
+    display: none;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 30px 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.row select.sizeSelect {
+    width: 65.98px;
+    height: 25.30px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 1.81px;
+    font-size: 10.85px;
+}
+
+.row select.colorSelect {
+    width: 72.30px;
+    height: 25.30px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 1.81px;
+    font-size: 10.85px;
+}
+
+.headings,
+.count {
+    width: 10px;
+    height: 11px;
+    font-size: 9.94px;
+}
+
+/* body styles end */
+
+/* footer Styles starts */
+
+.cart-footer {
+    width: 342px;
+    background: #fff;
+    padding: 18px;
+    font-family: Arial, sans-serif;
+}
+
+.cart-footer-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.free-delivery {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #ff6c8f;
+
+}
+
+
+.total-price {
+    color: #000;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 0;
+    padding-right: 1px;
+}
+
+.add-cart-btn {
+    font-family: 'Inter', sans-serif;
+    background: #ff5c85;
+    border: none;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    width: 342px;
+    height: 40px;
+    border-radius: 4px;
+    padding: 10px;
+    gap: 8px;
+    opacity: 1;
+    
+}
+
+.simple-text {
+    text-align: right;
+    color: #777;
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 400;
+
+}
+/* footer Styles end */
